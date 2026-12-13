@@ -1,0 +1,70 @@
+# Check whether a day is a weekday or a weekend day
+# num = int(input("Enter the day of the week as a number: "))
+# if num < 6:
+#     print("This is a weekday.")
+# else:
+#     print("This is a weekend day.")
+#
+# if num > 7 or num < 0:
+#     print("Invalid day number.")
+
+
+# Check De Morgan's law for random Boolean values
+# import random
+#
+# x = random.randint(0, 1)
+# y = random.randint(0, 1)
+# z = random.randint(0, 1)
+# print(x)
+# print(y)
+# print(z)
+#
+# if (not (x or y or z)) == (not x and not y and not z):
+#     print("The statement is true for these values.")
+
+
+# Find the quadrant of a point
+# print("Neither X nor Y can be zero.")
+# X = int(input("Enter the X coordinate: "))
+# Y = int(input("Enter the Y coordinate: "))
+#
+# if X == 0 or Y == 0:
+#     print("Invalid coordinate. Please try again.")
+#     exit()
+# if X > 0 and Y > 0:
+#     print("First quadrant")
+# if X < 0 and Y < 0:
+#     print("Third quadrant")
+# if X > 0 and Y < 0:
+#     print("Fourth quadrant")
+# if X < 0 and Y > 0:
+#     print("Second quadrant")
+
+
+# Show the coordinate ranges for a quadrant
+# num = int(input("Enter a quadrant number from 1 to 4: "))
+#
+# if num < 0 or num > 4:
+#     print("Invalid quadrant number. Please try again.")
+#     exit()
+#
+# if num == 1:
+#     print("Both X and Y are positive.")
+# if num == 2:
+#     print("X is negative and Y is positive.")
+# if num == 3:
+#     print("Both X and Y are negative.")
+# if num == 4:
+#     print("X is positive and Y is negative.")
+
+
+# Calculate the distance between two points
+import math
+
+x1 = float(input("Enter x1: "))
+y1 = float(input("Enter y1: "))
+x2 = float(input("Enter x2: "))
+y2 = float(input("Enter y2: "))
+
+a = math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
+print(f"Distance: {a:.3f}")
