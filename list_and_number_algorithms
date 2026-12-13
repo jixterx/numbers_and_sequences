@@ -1,0 +1,63 @@
+# Sum of elements at odd indices
+x = [2, 3, 5, 9, 3]
+summ = 0
+
+for i in range(1, len(x), 2):
+    summ += x[i]
+
+print(f"{x} -> Sum of elements at odd indices: {summ}")
+
+
+# Multiply elements from opposite ends of a list
+def mult_lst(lst):
+    l = len(lst) // 2 + 1 if len(lst) % 2 != 0 else len(lst) // 2
+    new_lst = [lst[i] * lst[len(lst) - i - 1] for i in range(l)]
+    print(new_lst)
+
+
+lst = [2, 3, 4, 5, 6]
+mult_lst(lst)
+
+lst = list(map(int, input("Enter integers separated by spaces:\n").split()))
+mult_lst(lst)
+
+
+# Difference between the largest and smallest nonzero fractional parts
+lst = list(map(float, input("Enter numbers separated by spaces:\n").split()))
+new_lst = [round(i % 1, 2) for i in lst if i % 1 != 0]
+print(max(new_lst) - min(new_lst))
+
+
+# Convert a decimal integer to binary
+s = ""
+n = int(input("Enter a positive integer to convert to binary:\n"))
+
+while n != 0:
+    s = str(n % 2) + s
+    n //= 2
+
+print(s)
+
+
+# Fibonacci numbers at positive and negative indices
+def get_fibonacci(n):
+    fibo_nums = []
+    a, b = 1, 1
+
+    for i in range(n - 1):
+        fibo_nums.append(a)
+        a, b = b, a + b
+
+    a, b = 0, 1
+
+    for i in range(n):
+        fibo_nums.insert(0, a)
+        a, b = b, a - b
+
+    return fibo_nums
+
+
+n = int(input("Enter a positive integer for the Fibonacci sequence:\n"))
+fibo_nums = get_fibonacci(n)
+print(fibo_nums)
+print(fibo_nums.index(0))
